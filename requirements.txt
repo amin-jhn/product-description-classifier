@@ -1,0 +1,11 @@
+gensim>=4.3.3,<4.4
+jupyterlab
+matplotlib
+nltk
+numpy<2
+pandas>=2,<3
+scikit-learn
+scipy>=1.10,<1.13
+seaborn
+spacy>=3.7,<4
+xgboost
